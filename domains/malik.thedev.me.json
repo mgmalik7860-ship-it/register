@@ -1,0 +1,11 @@
+{
+  "subdomain": "malik",
+  "domain": "thedev.me",
+  "email_or_discord": "mgmalik786@gmail.com",
+  "github_username": "mgmalik7860-ship-it",
+  "description": "Personal developer portfolio showcasing custom websites, Shopify storefronts, and automation bots",
+  "records": {
+    "CNAME": ["mgmalik7860-ship-it.github.io"]
+  },
+  "proxied": true
+}
